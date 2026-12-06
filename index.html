@@ -177,7 +177,15 @@ body:not(.ads-on) .adslot{display:none!important}
 
 </style><!--zg-ld--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Kedim Blocks", "url": "https://zaibgames.com/kedim-blocks/", "description": "Kedim Blocks by Zaib: drag cute clay blocks onto the 8x8 board, fill rows and columns to pop them, and chain clears for big combos. Endless mode with a best score, a new Daily board every day and a 40 level Adventure with Kedim the orange cat. Earn Batik and Kuih skins by playing. Free, kid-friendly.", "genre": "Puzzle", "applicationCategory": "Game", "operatingSystem": "Any", "gamePlatform": ["Web browser", "Mobile web browser"], "playMode": "SinglePlayer", "inLanguage": "en", "isAccessibleForFree": true, "author": {"@type": "Person", "name": "Zaib"}, "publisher": {"@type": "Organization", "name": "Games by Zaib", "url": "https://zaibgames.com/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "image": "https://zaibgames.com/kedim-blocks/og.jpg"}</script><!--/zg-ld-->
 <style id="zg-share-play">/* Share shows only on menus, pause and results: hidden at once when play starts */body:not(:has(#scrTitle:not(.hidden))):not(:has(#scrMap:not(.hidden))):not(:has(#scrSkins:not(.hidden))):not(:has(#scrEnd:not(.hidden))) #zgShare{display:none!important}</style>
-<script type="application/ld+json" id="zg-crumbs-ld">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://zaibgames.com/"}, {"@type": "ListItem", "position": 2, "name": "Puzzle", "item": "https://zaibgames.com/games/puzzle/"}, {"@type": "ListItem", "position": 3, "name": "Kedim Blocks", "item": "https://zaibgames.com/kedim-blocks/"}]}</script></head>
+<script type="application/ld+json" id="zg-crumbs-ld">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://zaibgames.com/"}, {"@type": "ListItem", "position": 2, "name": "Puzzle", "item": "https://zaibgames.com/games/puzzle/"}, {"@type": "ListItem", "position": 3, "name": "Kedim Blocks", "item": "https://zaibgames.com/kedim-blocks/"}]}</script><!--zgp1206:kedim-blocks--><style>
+/* Short landscape: title starts below the More games / Share pills */
+@media (orientation:landscape) and (max-height:400px){#scrTitle{padding-top:calc(env(safe-area-inset-top,0px) + 54px);padding-bottom:calc(env(safe-area-inset-bottom,0px) + 30px)}.tart{height:min(28vh,170px)}}
+/* Tapping a locked skin: short shake and the unlock hint lights up */
+.sk.skno{animation:skno .45s ease-in-out}
+.sk.skno .skt small{color:#c0392b;opacity:1}
+.sk.skno .skon.lk{background:#ff8a65;box-shadow:0 3px 0 #c4573a}
+@keyframes skno{20%{transform:translateX(-7px)}40%{transform:translateX(7px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+</style><!--/zgp1206:kedim-blocks--></head>
 <body>
 <!--zg-about--><noscript><div id="zg-about" style="display:none"><div style="max-width:720px;margin:0 auto"><h1 style="font-size:28px;margin:0 0 8px">Kedim Blocks: free to play in your browser</h1><p><b>Kedim Blocks could not start here.</b> Please check that your settings let games run on web pages, then reload this page to play. It is free, with no download or sign-up.</p><p><a style="color:#c4b5fd" href="/guides/kedim-blocks/">Read the Kedim Blocks guide</a> or <a style="color:#c4b5fd" href="/">play another game</a>.</p></div></div></noscript><!--/zg-about-->
 <!--zg-info--><div id="zg-info" data-title="#scrTitle" style="display:none"><style>#zg-info{position:fixed;left:0;right:0;bottom:0;z-index:2147482000;font:700 13px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;-webkit-text-size-adjust:100%;text-align:center;pointer-events:none}
@@ -328,4 +336,6 @@ document.addEventListener('click',function(e){var t=e.target,s=t&&t.closest&&t.c
 var B=P.querySelectorAll('.zg-back');for(var i=0;i<B.length;i++)B[i].addEventListener('click',function(){set(false)});
 document.addEventListener('keydown',function(e){if(open&&e.key==='Escape'){e.stopPropagation();set(false)}},true);
 if(!open){P.classList.add('zg-hide');tab(false)}}catch(x){}})();</script></section><!--/zg-page-->
-</body></html>
+<!--zgp1206:kedim-blocks--><script>
+document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('#skBox .sk');if(!c||!c.querySelector('.skon.lk'))return;c.classList.remove('skno');void c.offsetWidth;c.classList.add('skno');clearTimeout(c._skno);c._skno=setTimeout(function(){c.classList.remove('skno')},1200)});
+</script><!--/zgp1206:kedim-blocks--></body></html>
